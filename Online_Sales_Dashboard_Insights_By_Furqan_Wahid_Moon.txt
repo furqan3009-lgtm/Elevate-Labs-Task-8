@@ -1,0 +1,13 @@
+Online Sales Dashboard – Key Insights
+
+1️ Credit Cards dominate sales, accounting for 50% of total units sold (120 out of 240).
+This indicates that customers largely prefer using credit cards for online purchases.
+
+2️ North America leads in revenue generation, contributing ₹36,844, followed by Asia (₹22,455) and Europe (₹21,268).
+This shows North America is the strongest market region.
+
+3️ Electronics is the top-performing product category, generating ₹34,982 in total revenue, followed by Home Appliances and Sports.
+High demand for electronics highlights a strong consumer interest in tech-related products.
+
+4️ The average unit price is ₹236.4, suggesting a balanced pricing range across categories.
+There is potential to increase profitability in mid-range segments like Clothing and Beauty Products.
